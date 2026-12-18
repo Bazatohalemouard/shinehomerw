@@ -1,0 +1,1 @@
+import Store from "@/components/Store"; import { getCatalogue } from "@/lib/catalogue"; export const dynamic = "force-dynamic"; export default async function Home(){const data=await getCatalogue();return <Store {...data}/>;}
